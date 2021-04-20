@@ -11,7 +11,7 @@ In order to receive updates, sign up for https://groups.google.com/g/gardener.
 # Meeting
 
 **Schedule:** Bi-weekly 1h call on Thursday at 09:00 UTC/10:00 CET. Contains up to two 25min technical talks followed by 10min Q&A. <br/>
-**Meeting URL**: [Zoom](#) <br/>
+**Meeting URL**: Zoom URL https://sap-se.zoom.com/j/99036870124?pwd=b0JUZFFlMmFFaE5KQkZycTMza0ExUT09 (Password: 789243). You can join by Skype for Business using https://sap-se.zoom.us/skype/99036870124.  <br/>
 **Host/Main contact:** [Pavel Pavlov](https://twitter.com/PavelnPavlov) <br/>
 **Recordings:** Uploaded to https://www.youtube.com/c/GardenerProject in the [2021 Playlist](https://www.youtube.com/playlist?list=PLozz-rrEP0dumVYNGyCALotVMOKreWs7z)
 
