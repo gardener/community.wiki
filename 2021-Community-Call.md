@@ -34,7 +34,7 @@ Please list out here proposals for future talks.
 
 | Date (DD.MM.YY) | Title (80 chars) | Speaker First Name Last Name (Role) | Company | Additional Materials |
 | --- | --- | --- | --- | --- |
-| 16.04.21 | [Restricting the gardenlet’s permissions in the garden cluster](#) | [Rafael Franzke](#) (Software Developer) | [SAP](https://sap.com) | --- |
+| 16.04.21 | [Restricting the gardenlet’s permissions in the garden cluster](https://youtu.be/xR3RIxKDqB4) | [Rafael Franzke](https://www.linkedin.com/in/rafael-franzke-1a6559109) (Software Developer) | [SAP](https://sap.com) | --- |
 | 31.03.21 | [Kubevirt: the whys and hows](https://www.youtube.com/watch?v=u7R7mr4cB50) | [Brian Topping](https://www.linkedin.com/in/briantopping/) (Founder & CTO) | [Cognitive LLC](#) | [PPT](https://drive.google.com/drive/u/1/folders/13dNPP-iZH0ZfS_4Zc1abqO5SKUUeEMMF) |
 | 26.03.21 | [Kupid - An arrow to Affinity](https://youtu.be/IYA1nPSr2Cg) | [Amshuman Rao Karaya](#) (Architect) <br/>[Ashwani Kumar](#) (Manager) | [SAP](https://sap.com) | [PPT](https://drive.google.com/drive/u/1/folders/1HIVwnSr5xM207Q8YsbV8gwMSXXB0s9JM) |
 | 05.03.21 | [Gardener Dashboard Update](https://youtu.be/xf3E_ke324M) | [Lukas Gross](https://www.linkedin.com/in/lukas-gross-82492a44/) (Software Developer) | [SAP](https://sap.com) | [PPT](https://drive.google.com/drive/u/1/folders/1HxzZaMaKx_XAQC9U9I4x02_3XQAYoeWJ) |
