@@ -24,11 +24,11 @@ Please list out here proposals for future talks.
 
 | Date (DD.MM.YY) | Title (80 chars) | Speaker Last Name, First Name <email> (Role @ SAP) | Team or Product | Status |
 | --- | --- | --- | --- | --- |
-| 27.05.21 | Slot 1 is free. Push your talk idea here! | | | |
-| 27.05.21 | Slot 2 is free. Push your talk idea here! | | | |
+| 10.06.21 | Slot 1 (30min) is free. Share your idea! | | | |
+| 10.06.21 | Slot 2 (30min) is free. Share your idea! | | | |
 |  |  |  |  |  |
-| 10.06.21 | Slot 1 is free. Push your talk idea here! | | | |
-| 10.06.21 | Slot 2 is free. Push your talk idea here! | | | |
+| 24.06.21 | Slot 1 (30min) is free. Share your idea! | | | |
+| 24.06.21 | Slot 2 (30min) is free. Share your idea! | | | |
 
 # History
 
