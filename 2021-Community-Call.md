@@ -24,14 +24,11 @@ Please list out here proposals for future talks.
 
 | Date (DD.MM.YY) | Title (80 chars) | Speaker Last Name, First Name <email> (Role @ Company) | Team or Product | Status |
 | --- | --- | --- | --- | --- |
-| 22.07.21 | Slot 1 (30min) is free. Share your idea! | | | |
-| 22.07.21 | Slot 2 (30min) is free. Share your idea! | | | |
+| 02.09.21 | Introducing the Hetzner Cloud Extension: Our experience during the development | Wolf, Tobias; Gesslein, Lothar | 23 Technologies | Scheduled |
+| 16.09.21 | Slot 2 (30min) is free. Share your idea! | | | |
 |  |  |  |  |  |
-| 05.08.21 | Introducing the Hetzner Cloud Extension: Our experience during the development | Wolf, Tobias; Gesslein, Lothar | 23 Technologies | Scheduled |
-| 05.08.21 | Slot 2 (30min) is free. Share your idea! | | | |
-|  |  |  |  |  |
-| 19.08.21 | Slot 1 (30min) is free. Share your idea! | | | |
-| 19.08.21 | Slot 2 (30min) is free. Share your idea! | | | |
+| 30.09.21 | Slot 1 (30min) is free. Share your idea! | | | |
+| 30.09.21 | Slot 2 (30min) is free. Share your idea! | | | |
 
 # History
 
