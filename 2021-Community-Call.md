@@ -24,18 +24,23 @@ Please list out here proposals for future talks.
 
 | Date (DD.MM.YY) | Title (80 chars) | Speaker Last Name, First Name <email> (Role @ Company) | Team or Product | Status |
 | --- | --- | --- | --- | --- |
-| 02.09.21 | Introducing the Hetzner Cloud Extension: Our experience during the development | Wolf, Tobias; Gesslein, Lothar | 23 Technologies | Scheduled |
+| 16.09.21 | Open | | | |
+| 30.09.21 | Open | | | |
 |  |  |  |  |  |
-| 16.09.21 | Slot 1 (30min) is free. Share your idea! | | | |
-| 16.09.21 | Slot 2 (30min) is free. Share your idea! | | | |
+| 14.10.21 | Open | | | |
+| 28.10.21 | Open | | | |
 |  |  |  |  |  |
-| 30.09.21 | Slot 1 (30min) is free. Share your idea! | | | |
-| 30.09.21 | Slot 2 (30min) is free. Share your idea! | | | |
+| 11.11.21 | Open | | | |
+| 25.11.21 | Open | | | |
+|  |  |  |  |  |
+| 09.12.21 | Open | | | |
+
 
 # History
 
 | Date (DD.MM.YY) | Title (80 chars) | Speaker First Name Last Name (Role) | Company | Additional Materials |
 | --- | --- | --- | --- | --- |
+| 02.09.21 | [Introducing the Hetzner Cloud Extension: Our experience during the development](https://youtu.be/kI4-FaQqNnY) | Wolf, Tobias; Gesslein, Lothar | [23 Technologies](https://23technologies.cloud/en) |[PPT](https://drive.google.com/drive/folders/1nuaMe-EYexdS13RWG4UBITC6Rj2aALXM) |
 | 16.04.21 | [Restricting the gardenlet’s permissions in the garden cluster](https://youtu.be/xR3RIxKDqB4) | [Rafael Franzke](https://www.linkedin.com/in/rafael-franzke-1a6559109) (Software Developer) | [SAP](https://sap.com) | --- |
 | 31.03.21 | [Kubevirt: the whys and hows](https://www.youtube.com/watch?v=u7R7mr4cB50) | [Brian Topping](https://www.linkedin.com/in/briantopping/) (Founder & CTO) | [Cognitive LLC](#) | [PPT](https://drive.google.com/drive/u/1/folders/13dNPP-iZH0ZfS_4Zc1abqO5SKUUeEMMF) |
 | 26.03.21 | [Kupid - An arrow to Affinity](https://youtu.be/IYA1nPSr2Cg) | [Amshuman Rao Karaya](#) (Architect) <br/>[Ashwani Kumar](#) (Manager) | [SAP](https://sap.com) | [PPT](https://drive.google.com/drive/u/1/folders/1HIVwnSr5xM207Q8YsbV8gwMSXXB0s9JM) |
