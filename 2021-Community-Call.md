@@ -24,11 +24,7 @@ Please list out here proposals for future talks.
 
 | Date (DD.MM.YY) | Title (80 chars) | Speaker Last Name, First Name <email> (Role @ Company) | Team or Product | Status |
 | --- | --- | --- | --- | --- |
-| 16.09.21 | Open | | | |
-| 30.09.21 | Open | | | |
-|  |  |  |  |  |
-| 14.10.21 | Open | | | |
-| 28.10.21 | Open | | | |
+| 28.10.21 | High Performance Storage for bare metal kubernetes based on NVME over TCP | Stefan Majer | - | planned |
 |  |  |  |  |  |
 | 11.11.21 | Open | | | |
 | 25.11.21 | Open | | | |
