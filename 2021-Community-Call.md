@@ -1,7 +1,5 @@
 # Gardener Project Open Source Community Call
 
-# Overview
-
 This meeting serves the Open Source community of contributors and adopters of [Gardener Project](http://gardener.cloud/). The meeting aims at fostering technical knowledge exchanging in two main ways:
 - Gardener core developers roll out new information, share knowledge with the members and demonstrate new service capabilities.
 - Adopters and contributors share their use-cases, experience and exchange on future requirements.
@@ -24,11 +22,7 @@ Please list out here proposals for future talks.
 
 | Date (DD.MM.YY) | Title (80 chars) | Speaker Last Name, First Name <email> (Role @ Company) | Team or Product | Status |
 | --- | --- | --- | --- | --- |
-| 28.10.21 | High Performance Storage for bare metal kubernetes based on NVME over TCP | Stefan Majer | - | planned |
-|  |  |  |  |  |
-| 11.11.21 | Open | | | |
 | 25.11.21 | Open | | | |
-|  |  |  |  |  |
 | 09.12.21 | Open | | | |
 
 
@@ -36,6 +30,7 @@ Please list out here proposals for future talks.
 
 | Date (DD.MM.YY) | Title (80 chars) | Speaker First Name Last Name (Role) | Company | Additional Materials |
 | --- | --- | --- | --- | --- |
+|28.10.21|[Storage for Metal-Stack](https://youtu.be/gKq5WW46KmY)| Stefan Majer (CTO)|x-cellent technologies GmbH|[PPT](https://drive.google.com/drive/folders/1ig61Wzm64JXSIkIWgoZpEpocHc84Sqr2)|
 | 02.09.21 | [Introducing the Hetzner Cloud Extension: Our experience during the development](https://youtu.be/kI4-FaQqNnY) | Wolf, Tobias; Gesslein, Lothar | [23 Technologies](https://23technologies.cloud/en) |[PPT](https://drive.google.com/drive/folders/1nuaMe-EYexdS13RWG4UBITC6Rj2aALXM) |
 | 16.04.21 | [Restricting the gardenlet’s permissions in the garden cluster](https://youtu.be/xR3RIxKDqB4) | [Rafael Franzke](https://www.linkedin.com/in/rafael-franzke-1a6559109) (Software Developer) | [SAP](https://sap.com) | --- |
 | 31.03.21 | [Kubevirt: the whys and hows](https://www.youtube.com/watch?v=u7R7mr4cB50) | [Brian Topping](https://www.linkedin.com/in/briantopping/) (Founder & CTO) | [Cognitive LLC](#) | [PPT](https://drive.google.com/drive/u/1/folders/13dNPP-iZH0ZfS_4Zc1abqO5SKUUeEMMF) |
