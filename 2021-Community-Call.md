@@ -22,7 +22,7 @@ Please list out here proposals for future talks.
 
 | Date (DD.MM.YY) | Title (80 chars) | Speaker Last Name, First Name <email> (Role @ Company) | Team or Product | Status |
 | --- | --- | --- | --- | --- |
-| 25.11.21 | Open | | | |
+| 25.11.21 | Open | Hackathon "Hack The Metal" Summary | SAP & x-cellent| |
 | 09.12.21 | Open | | | |
 
 
