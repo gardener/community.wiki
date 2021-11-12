@@ -14,7 +14,7 @@ In order to receive updates, sign up for https://groups.google.com/g/gardener.
 **Host/Main contact:** [Pavel Pavlov](https://twitter.com/PavelnPavlov) <br/>
 **Recordings:** Uploaded to https://www.youtube.com/c/GardenerProject in the [2021 Playlist](https://www.youtube.com/playlist?list=PLozz-rrEP0dumVYNGyCALotVMOKreWs7z)
 
-If you don't have the invite - contact Pavel, after joining the DL.
+If you don't have the invite - contact Pavel, after joining the [Google Group](https://groups.google.com/g/gardener).
 
 # Proposals
 
