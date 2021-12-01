@@ -29,7 +29,7 @@ Please list out here proposals for future talks.
 
 | Date (DD.MM.YY) | Title (80 chars) | Speaker First Name Last Name (Role) | Company | Additional Materials |
 | --- | --- | --- | --- | --- |
-| 25.11.21 | Open | [Hackathon "Hack The Metal" Summary](https://www.youtube.com/watch?v=ZPAisXqjoTI) | SAP & x-cellent| |
+| 25.11.21 |[Hackathon "Hack The Metal" Summary](https://www.youtube.com/watch?v=ZPAisXqjoTI) | SAP & x-cellent| |
 |28.10.21|[Storage for Metal-Stack](https://youtu.be/gKq5WW46KmY)| Stefan Majer (CTO)|x-cellent technologies GmbH|[PPT](https://drive.google.com/drive/folders/1ig61Wzm64JXSIkIWgoZpEpocHc84Sqr2)|
 | 02.09.21 | [Introducing the Hetzner Cloud Extension: Our experience during the development](https://youtu.be/kI4-FaQqNnY) | Wolf, Tobias; Gesslein, Lothar | [23 Technologies](https://23technologies.cloud/en) |[PPT](https://drive.google.com/drive/folders/1nuaMe-EYexdS13RWG4UBITC6Rj2aALXM) |
 | 16.04.21 | [Restricting the gardenlet’s permissions in the garden cluster](https://youtu.be/xR3RIxKDqB4) | [Rafael Franzke](https://www.linkedin.com/in/rafael-franzke-1a6559109) (Software Developer) | [SAP](https://sap.com) | --- |
