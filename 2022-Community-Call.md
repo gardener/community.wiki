@@ -22,6 +22,4 @@ You can find here the next planned topics.
 But there is also always an open call for speakers! We're interested in what you have to say. If you want to participate, let us know!
 | Date       | Title | Speaker | Team / Product |
 | ---------- | ----- | ------- | -------------- |
-| 2022-01-20 |       |         |                |
-| 2022-02-03 |       |         |                |
-| 2022-02-17 |       |         |                |
+| 2022-02-17 |    gardenctl-v2 demo   |    Holger Koser, Lukas Gross, and Peter Sutter    |    SAP            |
