@@ -22,4 +22,9 @@ You can find here the next planned topics.
 But there is also always an open call for speakers! We're interested in what you have to say. If you want to participate, let us know!
 | Date       | Title | Speaker | Team / Product |
 | ---------- | ----- | ------- | -------------- |
-| 2022-02-17 |    gardenctl-v2 demo   |    Holger Koser, Lukas Gross, and Peter Sutter    |    SAP            |
+| 2022-03-17 |    Deploying and Developing Gardener Locally (Without Any External Infrastructure!)   |    Rafael Franzke and Tim Ebert    |    SAP            |
+
+# Archive
+| Date       | Title | Speaker | Team / Product |Links|
+| ---------- | ----- | ------- | -------------- |-------------- |
+| 2022-02-17 |    gardenctl-v2 demo   |    Holger Koser, Lukas Gross, and Peter Sutter    |    SAP            | [Recording](https://www.youtube.com/watch?v=U1VvyQiE3Jg) <br> [Slides](https://docs.google.com/presentation/d/1WxvMwdJ1WT2YvTox8Ni_IyX4Qpsz3-87IS5M53FwSvU/edit#slide=id.p1)|
