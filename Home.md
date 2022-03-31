@@ -19,12 +19,10 @@ This meeting serves the Open Source community of contributors and adopters of [G
 
 **When is the meeting and how can you get in?**
 
-This is a bi-weekly Zoom meeting that is scheduled for one hour (usually 25 minutes of presentation and 10 minutes of Q&A/ discussion).
-
-**Schedule:** Bi-weekly 1h call on Thursday at 10:00 CET<br/>
+**Schedule:** On-demand call, usually on Thursday at 10:00 CET<br/>
 **Shared Calendar:** https://calendar.google.com/calendar/u/0/embed?src=gardener.cloud.community@gmail.com <br/>
 **Meeting URL:** https://sap-se.zoom.us/j/93531140397?pwd=bDRoZStDeC9KNjRHekRvVmtyTVY4UT09 (Passcode: 443925)  <br/>
 **Host/Main contact:** [Jessica Katz](mailto:jessica.katz@sap.com) <br/>
-**Recordings:** Uploaded to https://www.youtube.com/c/GardenerProject in the [2021 Playlist](https://www.youtube.com/playlist?list=PLozz-rrEP0dumVYNGyCALotVMOKreWs7z)
+**Recordings:** Uploaded to https://www.youtube.com/c/GardenerProject
 
 If you don't have the invite - contact Jessica, after joining the DL.
