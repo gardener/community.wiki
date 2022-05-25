@@ -20,6 +20,7 @@ You can find here the next planned topics.
 But there is also always an open call for speakers! We're interested in what you have to say. If you want to participate, let us know!
 | Date       | Title | Speaker | Team / Product |
 | ---------- | ----- | ------- | -------------- |
+| 2022-06-09       | Gardener Extension Development <br>From scratch to the gardener-extension-shoot-flux | Jens Schneider | 23 Technologies|
 
 
 # Archive
